@@ -1,0 +1,32 @@
+
+.footer {
+  background: #0b1425;
+  border-top: 1px solid #263b59;
+  padding: 22px 0 14px;
+  margin-top: 45px;
+  text-align: center;
+}
+
+.footer-logo {
+  color: #f1f5f9;
+  font-size: 21px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.footer-logo span {
+  color: var(--primary);
+}
+
+.footer-content p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #263b59;
+  padding-top: 10px;
+  color: #64748b;
+  font-size: 12px;
+}
